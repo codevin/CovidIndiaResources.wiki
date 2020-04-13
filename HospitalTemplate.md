@@ -4,7 +4,6 @@ Hospital Admin: Please contact the Contributor/Volunteer for updation of informa
 
 | Column | Fill in here |
 | -- | -- | 
-| **Updated on date** | 12 Apr 2020 |
 | **Hospital Name** | Thane Civil Hospital for Covid Patients |
 | **Address** |  |
 | **Main Contact** | DrPrasannaDeshmukh |
@@ -14,6 +13,7 @@ Hospital Admin: Please contact the Contributor/Volunteer for updation of informa
 | **PPE Requirements per day** |  50 |
 | **N95 Masks Requirements** |  |
 | **Other Requirements** | |
+| **Last Updated on** | 12 Apr 2020 |
 
 
 
