@@ -4,7 +4,7 @@
 
 Contributed By | Name of Hospital | Hospital Contact
 ------------ | ------------- | -----
-[[DrBhagyashreeYadav]] | ThaneCivilHospital (for Covid)  | DrPrasannaDeshmukh
+[[NavneetYadav]] | [[ThaneCivilHospital]] (for Covid)  | DrPrasannaDeshmukh
 
 
 ## Delhi Area
