@@ -6,7 +6,7 @@ Hospital Admin: Please contact the Contributor/Volunteer for updation of informa
 | -- | -- | 
 | **Hospital Name** | Thane Civil Hospital for Covid Patients |
 | **Address** |  |
-| **Main Contact** | DrPrasannaDeshmukh |
+| **Main Contact** | [[DrPrasannaDeshmukh]] |
 | **Capacity** |  |
 | **Admitted Covid Cases** | 50 |
 | **Readiness for more cases** | 50 |
