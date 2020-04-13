@@ -4,16 +4,22 @@ Hospital Admin: Please contact the Contributor/Volunteer for updation of informa
 
 | Column | Fill in here |
 | -- | -- | 
-| **Hospital Name** | Thane Civil Hospital for Covid Patients |
+| **Hospital Name** |  |
 | **Address** |  |
-| **Main Contact** | DrPrasannaDeshmukh |
+| **Main Contact** |  |
 | **Capacity** |  |
-| **Admitted Covid Cases** | 50 |
-| **Readiness for more cases** | 50 |
-| **PPE Requirements per day** |  50 |
+| **Admitted Covid Cases** |  |
+| **Readiness for more cases** |  |
+| **PPE Requirements per day** |  |
 | **N95 Masks Requirements** |  |
 | **Other Requirements** | |
-| **Last Updated on** | 12 Apr 2020 |
+| **Last Updated on** |  |
+
+# Contributor Contact:
+
+| Name | Email | Phone |
+| -- | -- | -- |
+| [[NavneetYadav]] | | |
 
 
 
