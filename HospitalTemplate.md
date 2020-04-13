@@ -17,5 +17,3 @@ Hospital Admin: Please contact the Contributor/Volunteer for updation of informa
 
 
 
-Brief Description | Hospital Contact | PPE Requirements | N95 Masks | Ventilator Requirements | 
-Currently 30 covid patients, 30 more expected  | 50 per day | - | - | 
